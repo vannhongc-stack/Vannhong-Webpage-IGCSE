@@ -1,0 +1,24 @@
+body {
+  margin: 20px;
+}
+p {
+  border: 2px solid powderblue;
+}   
+body {
+  background-color: lightblue;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+}
+
+p {
+  text-align: center;
+  font-family: verdana;
+  font-size: 20px;
+}
+img{
+border-radius: 8px;
+
+}
